@@ -1,0 +1,97 @@
+* {
+    /* margin: 0;
+    padding: 0; */
+    box-sizing: border-box;
+}
+
+.heading {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #fff;
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+
+body {
+    background: #94BDF9;
+    background: linear-gradient(90deg, rgba(148, 189, 249, 1) 55%, rgba(227, 182, 255, 1) 100%);
+}
+
+.quiz-section {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+/* input[type="radio"]:checked {
+    background: #8ec5fc;
+
+}*/
+
+
+
+.quiz {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+input[type="radio"] {
+    background: #8ec5fc;
+    cursor: pointer;
+}
+
+.option {
+    font-size: 22px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    margin: 20px 0 10px 0;
+    padding: 10px;
+}
+.option:hover {
+    background: #8dc3f9;
+    border: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+ul {
+    list-style: none;
+    margin: 20px 30px 20px 0px;
+}
+
+button {
+    font-size: 20px;
+    display: block;
+    background: #7090e7;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    margin: 15px auto 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #195dfc;
+}
+
+@media (max-width: 600px) {
+    .quiz-section {
+        padding: 15px;
+        margin: 10px;
+    }
+
+    .option {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    button {
+        font-size: 18px;
+        padding: 8px 16px;
+    }
+}
