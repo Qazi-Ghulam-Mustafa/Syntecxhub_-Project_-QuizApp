@@ -216,7 +216,7 @@ var score = 0;
 // Load Quiz Or Quiz Data in options and question
 var loadQuiz = () => {
     const { question, options } = quizData[currentQuiz];
-    console.log(question);
+    // console.log(question);
     questionElement.innerText = question;
     // options.forEach((currentOption, index) => {
     // })
